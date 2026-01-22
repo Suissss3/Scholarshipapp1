@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Scholarshipapp1</string>
+    <string-array name="application_status_array">
+        <item>Pending Review</item>
+        <item>Approved</item>
+        <item>Rejected</item>
+        <item>For Interview</item>
+    </string-array>
+    <string name="drawer_open">Open drawer</string>
+    <string name="drawer_close">Close drawer</string>
+
+</resources>

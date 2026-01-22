@@ -1,0 +1,88 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg"
+    android:layout_margin="8dp"
+    card_view:cardCornerRadius="12dp"
+    card_view:cardElevation="6dp"
+    card_view:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎓 Scholarship Name"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/txtDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Short description"
+            android:textSize="14sp"
+            android:textColor="#444444"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/txtDeadline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 Deadline: "
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtBenefits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💰 Benefits: "
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtRequirements"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📋 Requirements: "
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:paddingBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:paddingTop="8dp">
+
+            <Button
+                android:id="@+id/btnEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edit"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="@android:color/holo_red_dark" />
+
+            <Button
+                android:id="@+id/btnDelete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Delete"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="12dp"
+                android:backgroundTint="@android:color/holo_red_dark" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

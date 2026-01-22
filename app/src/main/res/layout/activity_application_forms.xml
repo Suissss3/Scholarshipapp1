@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:spacing="8dp">
+
+        <!-- Transcript of Records -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Transcript of Records (TOR).pdf"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnUploadTOR"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload TOR" />
+
+        <TextView
+            android:id="@+id/txtTORFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No file chosen"
+            android:textColor="#666666" />
+
+        <!-- Good Moral -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Certificate of Good Moral Character.pdf"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnUploadGoodMoral"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Good Moral.pdf" />
+
+        <TextView
+            android:id="@+id/txtGoodMoralFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No file chosen"
+            android:textColor="#666666" />
+
+        <!-- Recommendation Letters -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recommendation Letters.pdf"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnUploadRecommendation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Recommendation.pdf" />
+
+        <TextView
+            android:id="@+id/txtRecommendationFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No file chosen"
+            android:textColor="#666666" />
+
+        <!-- ITR / Certificate of Indigency -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Certificate of Indigency.pdf"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnUploadITR"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload COI.pdf" />
+
+        <TextView
+            android:id="@+id/txtITRFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No file chosen"
+            android:textColor="#666666" />
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btnSubmitApplication"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit Application"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</ScrollView>
